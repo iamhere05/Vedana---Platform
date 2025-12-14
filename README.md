@@ -1,2 +1,2 @@
-# Vedana---Platform
-AI-powered interactive learning platform
+# Vedana---Platform 
+AI-powered interactive learning platform (Team C)
